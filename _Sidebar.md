@@ -3,5 +3,5 @@
 [Home](https://github.com/ICodeMaster/CelestialWorkingsShips/wiki)
 ----
 ### Carrier Information
-* Carrier Layout - Slots and Sections
-* Needed Work
+* [Carrier Layout - Slots and Sections](https://github.com/ICodeMaster/CelestialWorkingsShips/wiki/Carrier-Layout)
+* [Needed Work](https://github.com/ICodeMaster/CelestialWorkingsShips/wiki/Needed-Work)
