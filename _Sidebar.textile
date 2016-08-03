@@ -1,7 +1,0 @@
-h3. Celestial Workings Ship Wiki - For change documentation
-___________________________________________________________________
-"Home":https://github.com/ICodeMaster/CelestialWorkingsShips/wiki
-___________________________________________________________________
-Carrier Information
-* Carrier Layout - Slots and Sections
-* Needed Work
