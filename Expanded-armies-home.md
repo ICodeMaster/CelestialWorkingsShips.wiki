@@ -1,0 +1,22 @@
+There are multiple types of force limit:
+
+# Forcelimit
+
+## Force limit
+This is how many armies you can sustain. Every one can sustain 5 armies plus one for every 3 non slave pops.
+## Force limit special
+You get 1 special soldier for every level of capital. Planetary administration you get 1. Planetary capital you get 2. Empire complex you get 3.
+## Force limit slave
+Slaves use there own force limit instead of force limit. You require a slave processing facility on the world and you get 1 for every 3 slave pops. Slave armies don't use force limit but draw from this limit
+## Force limit resources
+There is currently 3 resource armies in the game xeno cavalry, hover tanks, and titanic beasts. You get these from colonizing specific worlds or building special buildings gives you these. You can build 2 armies per resource.
+
+Defensive armies use 1/3 the force limit of offensive armies. So you can build 6 xeno cavalry per resource.
+
+**Planned/debated features:**
+Different pops give different force limit based on ethics. May be added latter if militarists struggle with force limit.
+Buildings give force limit. The problem is that sectors don't build these. If we rework buildings
+Getting force limit from xeno pops makes there rebellions more dangerous. You cannot get force limit from xenos without taking this risk.
+Native tribes that provide soldiers akin to the gurkhas.
+Different levels of garrison/defense. Like auto spawning a defensive army based on specific requirements. You cannot delete it and it always spawn
+Auto generated generals and assign them to armies.
