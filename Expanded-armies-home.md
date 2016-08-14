@@ -25,6 +25,7 @@ Blockades are worth much less. from 25% to 5%.
 # To do
 Make AI work with new armies
 Balance
+Make it work when you go far bellow the negative. This can be due to armies death.
 
 # Planned/debated features
 Different pops give different force limit based on ethics. May be added latter if militarists struggle with force limit.
