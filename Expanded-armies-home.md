@@ -20,3 +20,4 @@ Getting force limit from xeno pops makes there rebellions more dangerous. You ca
 Native tribes that provide soldiers akin to the gurkhas.
 Different levels of garrison/defense. Like auto spawning a defensive army based on specific requirements. You cannot delete it and it always spawn
 Auto generated generals and assign them to armies.
+Rework attachments. Make them not always positive so you don't require to modify attachments. Example default is defensive, slave, xeno cav, psionic, and one for every army type. Defensive gives you stronger defense and are ideal for defensive armies. Attaching a different army type gives you similar benefits to them. Slaves give you reduced upkeep, psionic gives more morale damage.
