@@ -13,6 +13,10 @@ There is currently 3 resource armies in the game xeno cavalry, hover tanks, and 
 
 Defensive armies use 1/3 the force limit of offensive armies. So you can build 6 xeno cavalry per resource.
 
+# Other changes
+Army changed. Health and damage are keep about the same.
+Maintenance 400% higher more when reinforcing. Up from 50%
+
 # Planned/debated features
 Different pops give different force limit based on ethics. May be added latter if militarists struggle with force limit.
 Buildings give force limit. The problem is that sectors don't build these. If we rework buildings
