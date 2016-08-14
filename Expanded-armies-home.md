@@ -14,8 +14,17 @@ There is currently 3 resource armies in the game xeno cavalry, hover tanks, and 
 Defensive armies use 1/3 the force limit of offensive armies. So you can build 6 xeno cavalry per resource.
 
 # Other changes
+24 armies per planet up from 12
+Planetary fortifications per pop increased.
+Lack of fortifications does not increase damage anymore.
 Army changed. Health and damage are keep about the same.
 Maintenance 400% higher more when reinforcing. Up from 50%
+War score for planets greatly increased. Base is the same per building from 1-5. So a world from 
+Blockades are worth much less. from 25% to 5%.
+2.5+0.25->0.5+0.25. So they are worth less. A 12 building world gives you 3.5 where before it gave 5.5
+# To do
+Make AI work with new armies
+Balance
 
 # Planned/debated features
 Different pops give different force limit based on ethics. May be added latter if militarists struggle with force limit.
