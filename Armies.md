@@ -88,6 +88,15 @@ First is offensive second is defensive
 * EC 30/15
 
 ##Foreign
+* Health 750
+* Morale 450
+* Damage 0-17.5
+* Morale Damage 0-25
+* Maintenance 0.3/0.15
+* Time 90/60
+* Mineral 60/30
+* EC 0/0
+* Does not have a species
 # Resources
 ## Hover tank
 ## Xeno cav
