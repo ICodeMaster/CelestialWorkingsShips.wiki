@@ -41,7 +41,9 @@ First is offensive second is defensive
 * EC 20/10
 
 # Special
+
 ## Synthetic army
+
 * Health 1125
 * Morale N/A
 * Damage 0-17.5
@@ -50,6 +52,7 @@ First is offensive second is defensive
 * Maintenance 0.4/0.2
 * Mineral 150/75
 * EC 20/10
+
 ## Psionic army
 * Health 625
 * Damage 0-17.5
@@ -59,6 +62,7 @@ First is offensive second is defensive
 * Maintenance 0.4/0.20
 * Mineral 100/50
 * EC 50/25
+
 ##xenomorph
 * Health 1125
 * Damage 0-27.5
@@ -68,6 +72,7 @@ First is offensive second is defensive
 * Maintenance 0.5/0.25
 * Mineral 130/65
 * EC 30/15
+
 ##Gene warrior
 * Health 1700
 * Damage 0-34
@@ -77,6 +82,7 @@ First is offensive second is defensive
 * Maintenance 0.8/0.4
 * Mineral 130/65
 * EC 30/15
+
 ##Foreign
 # Resources
 ## Hover tank
