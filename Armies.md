@@ -97,11 +97,50 @@ First is offensive second is defensive
 * Mineral 60/30
 * EC 0/0
 * Does not have a species
+* 2 per migration treaty
+
 # Resources
 ## Hover tank
+* Health 1000
+* Morale 300
+* Damage 0-20
+* Morale Damage 0-15
+* Maintenance 0.3/0.15
+* Time 180/120
+* Mineral 100/50
+* EC 40/20
+
 ## Xeno cav
+* Health 750
+* Morale 300
+* Damage 0-20
+* Morale Damage 0-25
+* Maintenance 0.34/0.17
+* Time 180/120
+* Mineral 100/50
+* EC 0/0
+
 ## Titanic beasts
+* Health 1500
+* Morale 300
+* Damage 0-30
+* Morale Damage 0-30
+* Maintenance 0.6/0.3
+* Time 180/120
+* Mineral 350/175
+* EC 50/25
+* Has no species
+
 # Hybrid army
 ## Psionic calvary
+* Health 750
+* Morale 600
+* Damage 0-25
+* Morale Damage 0-100
+* Maintenance 0.4/0.2
+* Time 180/120
+* Mineral 150/75
+* EC 50/25
+
 ## Hover synths
 ## Titanic beasts
