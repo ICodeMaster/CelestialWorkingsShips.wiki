@@ -19,7 +19,7 @@ First is offensive second is defensive
 * time 60/45
 * mineral 20/10
 * EC 0/0
-Uses slave force limit
+* Uses slave force limit
 
 ## Clone
 * Health 500
