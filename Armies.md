@@ -1,6 +1,5 @@
 First is offensive second is defensive
 # Normal
-Every unit besides slave consumes force limit. You start with 3 and get 1 for every 3 non slave pops. Slaves use there own force limit with 1 for every 3 slave pops with a slave processing facility. Defensive consume 1/2 the force limit.
 ## Generic
 * Health 500
 * Morale 300
@@ -20,7 +19,7 @@ Every unit besides slave consumes force limit. You start with 3 and get 1 for ev
 * time 60/45
 * mineral 20/10
 * EC 0/0
-Uses slave pops
+Uses slave force limit
 
 ## Clone
 * Health 500
@@ -41,9 +40,10 @@ Uses slave pops
 * Maintenance 0.4/0.2
 * Mineral 100/50
 * EC 20/10
+* Has no species
 
 # Special
-You get 1 for every level of planatry capital. 1 for planatery administration, 2 for planatery capital, and 3 for empire complex
+
 ## Synthetic army
 
 * Health 1125
@@ -54,6 +54,7 @@ You get 1 for every level of planatry capital. 1 for planatery administration, 2
 * Maintenance 0.4/0.2
 * Mineral 150/75
 * EC 20/10
+* Has no species
 
 ## Psionic army
 * Health 625
@@ -66,7 +67,7 @@ You get 1 for every level of planatry capital. 1 for planatery administration, 2
 * EC 50/25
 
 ##xenomorph
-* Health 1125
+* Health 1200
 * Damage 0-27.5
 * Morale Damage 0-27.5
 * Morale 150
@@ -74,6 +75,7 @@ You get 1 for every level of planatry capital. 1 for planatery administration, 2
 * Maintenance 0.5/0.25
 * Mineral 130/65
 * EC 30/15
+* Has no species
 
 ##Gene warrior
 * Health 1700
