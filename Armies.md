@@ -9,6 +9,7 @@ First is offensive second is defensive
 * Time 90/60
 * Mineral 60/30
 * EC 0/0
+
 ## Slave
 * Health 500
 * Morale 225
@@ -18,6 +19,7 @@ First is offensive second is defensive
 * time 60/45
 * mineral 20/10
 * EC 0/0
+
 ## Clone
 * Health 500
 * Morale 450
@@ -27,6 +29,7 @@ First is offensive second is defensive
 * Maintenance 0.3/0.15
 * Mineral 60/30
 * EC 10/5
+
 ## Robotic
 * Health 750
 * Damage 0-10
@@ -36,6 +39,7 @@ First is offensive second is defensive
 * Maintenance 0.4/0.2
 * Mineral 100/50
 * EC 20/10
+
 # Special
 ## Synthetic army
 * Health 1125
