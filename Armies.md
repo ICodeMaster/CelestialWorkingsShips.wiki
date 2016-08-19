@@ -1,5 +1,6 @@
 First is offensive second is defensive
 # Normal
+Every unit besides slave consumes force limit. You start with 3 and get 1 for every 3 non slave pops. Slaves use there own force limit with 1 for every 3 slave pops with a slave processing facility. Defensive consume 1/2 the force limit.
 ## Generic
 * Health 500
 * Morale 300
@@ -19,6 +20,7 @@ First is offensive second is defensive
 * time 60/45
 * mineral 20/10
 * EC 0/0
+Uses slave pops
 
 ## Clone
 * Health 500
@@ -41,7 +43,7 @@ First is offensive second is defensive
 * EC 20/10
 
 # Special
-
+You get 1 for every level of planatry capital. 1 for planatery administration, 2 for planatery capital, and 3 for empire complex
 ## Synthetic army
 
 * Health 1125
