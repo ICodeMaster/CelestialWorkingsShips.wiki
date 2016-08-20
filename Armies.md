@@ -46,10 +46,10 @@ First is offensive second is defensive
 
 ## Synthetic army
 
-* Health 1125
+* Health 1250
 * Morale N/A
-* Damage 0-17.5
-* Morale Damage 0-17.5
+* Damage 0-16
+* Morale Damage 0-16
 * Time 180/90
 * Maintenance 0.4/0.2
 * Mineral 150/75
@@ -70,7 +70,7 @@ First is offensive second is defensive
 * Health 1200
 * Damage 0-27.5
 * Morale Damage 0-27.5
-* Morale 150
+* Morale 300
 * Time 360/180
 * Maintenance 0.5/0.25
 * Mineral 130/65
@@ -143,4 +143,16 @@ First is offensive second is defensive
 * EC 50/25
 
 ## Hover synths
-## Titanic beasts
+* Health 1375
+* Morale N/A
+* Damage 0-22
+* Morale Damage 0-22
+* Maintenance 0.4/0.2
+* Time 180/120
+* Mineral 150/75
+* EC 50/25
+
+
+## xenomorph Titanic beasts
+
+removed
